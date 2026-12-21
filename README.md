@@ -19,6 +19,19 @@ This repository is the build people install: the engine,
 [compa-experts](https://github.com/lowmagic/compa-experts). What the product does is in the engine's
 [specification](https://github.com/lowmagic/compa-engine/blob/main/docs/SPEC.md).
 
+```mermaid
+flowchart TD
+    Ask["Open a case and ask a question"] --> Read["Compa searches the case files"]
+    Read --> Show["See what the evidence shows<br/>and what remains unclear"]
+    Show --> Next{"What do you need next?"}
+    Next -->|Investigate further| More["Ask a follow-up question"]
+    More --> Read
+    Next -->|Missing data| Request["Draft a request for the customer"]
+    Next -->|Share findings| Note["Draft an internal note"]
+    Request --> Copy["You review and copy the draft"]
+    Note --> Copy
+```
+
 ## Running it
 
 ```sh
