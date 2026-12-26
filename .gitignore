@@ -8,3 +8,5 @@ go.work.sum
 # The binary, and case stores an example run leaves.
 /compa
 .compa/
+
+/.state/
